@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "aihelpbases",
+  "info": {
+    "singularName": "aihelpbase",
+    "pluralName": "aihelpbases",
+    "displayName": "aihelpbase"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    }
+  }
+}
